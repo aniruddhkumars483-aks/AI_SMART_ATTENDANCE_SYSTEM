@@ -1,7 +1,7 @@
 # 🎓 AI-Based Smart Attendance Monitoring System
 
 An intelligent, real-time face recognition attendance monitoring system built with **Python**, **OpenCV (Haar Cascade + LBPH)**, and **Streamlit**. This application automates student and employee attendance tracking, prevents proxy/duplicate entries, and generates downloadable CSV attendance reports.
-
+(https://github.com/aniruddhkumars483-aks/AI_SMART_ATTENDANCE_SYSTEM)
 ---
 
 ## 📌 Overview & Problem Statement
